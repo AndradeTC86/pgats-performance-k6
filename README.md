@@ -90,6 +90,13 @@ k6 run .\tests\post_register.js
 k6 run .\tests\post_products.js
 ```
 
+Execute os cenários gerando o dashboard:
+
+```powershell
+K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=html-report.html k6 run ./tests/post_register.js
+K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=html-report.html k6 run ./tests/post_products.js
+```
+
 O K6 exibe os resultados e indica se os thresholds definidos para o cenário
 de cadastro foram atendidos.
 
