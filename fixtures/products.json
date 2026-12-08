@@ -1,0 +1,786 @@
+[
+  {
+    "name": "Notebook Pro 15",
+    "description": "Notebook para uso profissional com tela antirreflexo",
+    "categoryId": 2,
+    "price": 4599.9,
+    "stock": 100
+  },
+  {
+    "name": "Smartphone Horizon X1",
+    "description": "Smartphone com câmera tripla de 108 MP e 5G",
+    "categoryId": 1,
+    "price": 2899.0,
+    "stock": 85
+  },
+  {
+    "name": "Fone Bluetooth Wave Sound",
+    "description": "Fone de ouvido sem fio com cancelamento ativo de ruído",
+    "categoryId": 4,
+    "price": 499.9,
+    "stock": 140
+  },
+  {
+    "name": "Monitor Ultrawide 34 Vision",
+    "description": "Monitor curvo de 34 polegadas com taxa de 144 Hz",
+    "categoryId": 3,
+    "price": 2749.5,
+    "stock": 42
+  },
+  {
+    "name": "Teclado Mecânico Tactile 87",
+    "description": "Teclado compacto com switches táteis e iluminação RGB",
+    "categoryId": 5,
+    "price": 389.9,
+    "stock": 115
+  },
+  {
+    "name": "Mouse Gamer Precision Pro",
+    "description": "Mouse ergonômico com sensor óptico de até 25600 DPI",
+    "categoryId": 5,
+    "price": 279.0,
+    "stock": 160
+  },
+  {
+    "name": "Tablet Studio Tab 11",
+    "description": "Tablet de 11 polegadas com suporte a caneta digital",
+    "categoryId": 2,
+    "price": 2199.9,
+    "stock": 64
+  },
+  {
+    "name": "Smartwatch Pulse Fit 3",
+    "description": "Relógio inteligente com monitoramento cardíaco e GPS",
+    "categoryId": 6,
+    "price": 849.0,
+    "stock": 95
+  },
+  {
+    "name": "Cadeira Ergonômica Comfort Max",
+    "description": "Cadeira de escritório com apoio lombar ajustável em malha",
+    "categoryId": 7,
+    "price": 1349.9,
+    "stock": 38
+  },
+  {
+    "name": "Cafeteira Expresso Aroma Plus",
+    "description": "Cafeteira elétrica de 19 bar para grãos e pó",
+    "categoryId": 8,
+    "price": 629.0,
+    "stock": 73
+  },
+  {
+    "name": "Air Fryer Crisp 5.5L",
+    "description": "Fritadeira sem óleo com cesto amplo e painel digital",
+    "categoryId": 8,
+    "price": 549.9,
+    "stock": 88
+  },
+  {
+    "name": "Aspirador Robô CleanBot S5",
+    "description": "Robô aspirador com mapeamento a laser e recarga automática",
+    "categoryId": 9,
+    "stock": 1499.0,
+    "price": 1499.0
+  },
+  {
+    "name": "Roteador Wi-Fi 6 Mesh Dual",
+    "description": "Roteador de alta velocidade para cobertura residencial ampla",
+    "categoryId": 10,
+    "price": 429.9,
+    "stock": 110
+  },
+  {
+    "name": "SSD NVMe 1TB TurboRead",
+    "description": "Unidade de estado sólido M.2 com leitura até 7000 MB/s",
+    "categoryId": 11,
+    "price": 479.0,
+    "stock": 190
+  },
+  {
+    "name": "Webcam Full HD StreamCam",
+    "description": "Câmera para videoconferência em 1080p com microfone duplo",
+    "categoryId": 12,
+    "price": 259.9,
+    "stock": 125
+  },
+  {
+    "name": "Caixa de Som Portátil BoomBox Mini",
+    "description": "Caixa acústica resistente à água com 16 horas de bateria",
+    "categoryId": 4,
+    "price": 329.0,
+    "stock": 105
+  },
+  {
+    "name": "Mochila Executiva TechGuard",
+    "description": "Mochila impermeável com compartimento acolchoado para notebook",
+    "categoryId": 13,
+    "price": 219.9,
+    "stock": 130
+  },
+  {
+    "name": "Carregador GaN 65W TurboCharge",
+    "description": "Fonte compacta USB-C de carregamento rápido para notebooks e celulares",
+    "categoryId": 14,
+    "price": 169.9,
+    "stock": 210
+  },
+  {
+    "name": "Luminária de Mesa LED SmartLight",
+    "description": "Luminária articulada com ajuste de temperatura de cor e brilho",
+    "categoryId": 15,
+    "price": 189.0,
+    "stock": 92
+  },
+  {
+    "name": "Impressora Multifuncional EcoPrint",
+    "description": "Impressora tanque de tinta Wi-Fi para impressão e digitalização",
+    "categoryId": 16,
+    "price": 989.9,
+    "stock": 47
+  },
+  {
+    "name": "Microfone Condensador PodCast Pro",
+    "description": "Microfone USB cardioide para gravação de voz e transmissões",
+    "categoryId": 17,
+    "price": 419.0,
+    "stock": 68
+  },
+  {
+    "name": "Hub USB-C 8 em 1 ConnectHub",
+    "description": "Adaptador multiponta com HDMI 4K, leitores de cartão e USB 3.2",
+    "categoryId": 14,
+    "price": 199.9,
+    "stock": 155
+  },
+  {
+    "name": "Ventilador de Coluna SilentAir",
+    "description": "Ventilador silencioso com 6 pás e controle remoto",
+    "categoryId": 9,
+    "price": 289.0,
+    "stock": 77
+  },
+  {
+    "name": "Purificador de Ar PureBreath HEPA",
+    "description": "Purificador com filtro HEPA H13 para ambientes internos",
+    "categoryId": 18,
+    "price": 799.9,
+    "stock": 54
+  },
+  {
+    "name": "Balança Digital SmartScale Wi-Fi",
+    "description": "Balança de bioimpedância para composição corporal e peso",
+    "categoryId": 19,
+    "price": 159.9,
+    "stock": 120
+  },
+  {
+    "name": "Câmera de Segurança Dome 360",
+    "description": "Câmera interna Wi-Fi com visão noturna e detecção de movimento",
+    "categoryId": 20,
+    "price": 239.0,
+    "stock": 98
+  },
+  {
+    "name": "Fechadura Digital SmartLock Pro",
+    "description": "Fechadura eletrônica com biometria, senha e chave de emergência",
+    "categoryId": 20,
+    "price": 899.0,
+    "stock": 35
+  },
+  {
+    "name": "Garrafa Térmica Inox 950ml",
+    "description": "Garrafa de parede dupla que mantém líquidos frios por 24 horas",
+    "categoryId": 21,
+    "price": 129.9,
+    "stock": 180
+  },
+  {
+    "name": "Panela Elétrica Pressão CookMaster",
+    "description": "Panela de pressão digital de 6 litros com funções programadas",
+    "categoryId": 8,
+    "price": 469.0,
+    "stock": 61
+  },
+  {
+    "name": "Liquidificador TurboBlend 1200W",
+    "description": "Liquidificador com jarra de vidro e 6 velocidades com pulsar",
+    "categoryId": 8,
+    "price": 249.9,
+    "stock": 83
+  },
+  {
+    "name": "Suporte Articulado Duplo para Tela",
+    "description": "Braço articulado de mesa para dois monitores de 17 a 32 polegadas",
+    "categoryId": 7,
+    "price": 319.0,
+    "stock": 70
+  },
+  {
+    "name": "Mesa de Escritório LiftDesk",
+    "description": "Escrivaninha com regulagem elétrica de altura e tampo reforçado",
+    "categoryId": 7,
+    "price": 1899.0,
+    "stock": 24
+  },
+  {
+    "name": "Controle Sem Fio GamePad X",
+    "description": "Controle Bluetooth compatível com PC, console e dispositivos móveis",
+    "categoryId": 22,
+    "price": 299.9,
+    "stock": 112
+  },
+  {
+    "name": "HD Externo Portátil 2TB SafeDrive",
+    "description": "Disco rígido externo USB 3.0 para backup de arquivos e fotos",
+    "categoryId": 11,
+    "price": 439.0,
+    "stock": 94
+  },
+  {
+    "name": "Power Bank 20000mAh FastGo",
+    "description": "Bateria portátil de alta capacidade com dupla saída rápida",
+    "categoryId": 14,
+    "price": 179.9,
+    "stock": 175
+  },
+  {
+    "name": "Chaleira Elétrica Inox BoilFast",
+    "description": "Chaleira de 1,7 litro com desligamento automático e base giratória",
+    "categoryId": 21,
+    "price": 154.9,
+    "stock": 89
+  },
+  {
+    "name": "Torradeira Digital ToastCraft",
+    "description": "Torradeira para 2 fatias com 7 níveis de tostagem e descongelar",
+    "categoryId": 21,
+    "price": 189.9,
+    "stock": 66
+  },
+  {
+    "name": "Ferro a Vapor CeramicGlide",
+    "description": "Ferro de passar a vapor com base cerâmica antiaderente",
+    "categoryId": 9,
+    "price": 164.9,
+    "stock": 79
+  },
+  {
+    "name": "Secador de Cabelo IonStyle 2200W",
+    "description": "Secador com tecnologia iônica, ar frio e bocal direcionador",
+    "categoryId": 23,
+    "price": 229.9,
+    "stock": 102
+  },
+  {
+    "name": "Aparador de Pelos GroomPro 9 em 1",
+    "description": "Aparador recarregável à prova d'água com múltiplos pentes guia",
+    "categoryId": 23,
+    "price": 199.0,
+    "stock": 118
+  },
+  {
+    "name": "Escova Elétrica SonicClean",
+    "description": "Escova dental elétrica recarregável com timer e 3 modos de limpeza",
+    "categoryId": 19,
+    "price": 174.9,
+    "stock": 91
+  },
+  {
+    "name": "Projetor Portátil CinemaBeam",
+    "description": "Projetor compacto Full HD com foco automático e alto-falante integrado",
+    "categoryId": 24,
+    "price": 1299.0,
+    "stock": 44
+  },
+  {
+    "name": "Lâmpada Inteligente RGB Wi-Fi",
+    "description": "Lâmpada LED conectada controlável por aplicativo e assistente de voz",
+    "categoryId": 15,
+    "price": 69.9,
+    "stock": 240
+  },
+  {
+    "name": "Tomada Inteligente PlugSense",
+    "description": "Plug inteligente com medição de consumo energético e agendamento",
+    "categoryId": 25,
+    "price": 89.9,
+    "stock": 165
+  },
+  {
+    "name": "Filtro de Linha 8 Tomadas SurgeSafe",
+    "description": "Régua de tomadas com proteção contra surtos elétricos e chave liga-desliga",
+    "categoryId": 25,
+    "price": 94.9,
+    "stock": 150
+  },
+  {
+    "name": "Leitor de Cartão SD e MicroSD UHS-II",
+    "description": "Leitor de cartões de memória de alta velocidade para câmeras e drones",
+    "categoryId": 12,
+    "price": 79.9,
+    "stock": 135
+  },
+  {
+    "name": "Cabo HDMI 2.1 UltraSpeed 2m",
+    "description": "Cabo trançado compatível com resolução 8K a 60 Hz e 4K a 120 Hz",
+    "categoryId": 26,
+    "price": 64.9,
+    "stock": 220
+  },
+  {
+    "name": "Cabo USB-C para USB-C 100W 2m",
+    "description": "Cabo reforçado com chip E-Marker para transferência de dados e carga",
+    "categoryId": 26,
+    "price": 59.9,
+    "stock": 250
+  },
+  {
+    "name": "Base Refrigeradora para Notebook CoolPad",
+    "description": "Suporte inclinado com duas ventoinhas silenciosas e ajuste de ângulo",
+    "categoryId": 2,
+    "price": 139.9,
+    "stock": 86
+  },
+  {
+    "name": "Mesa Digitalizadora PenSketch M",
+    "description": "Mesa gráfica com área ativa de 10x6 polegadas e caneta sem bateria",
+    "categoryId": 27,
+    "price": 489.0,
+    "stock": 52
+  },
+  {
+    "name": "Fita de LED RGB 5 Metros FlexGlow",
+    "description": "Fita de iluminação adesiva com controle remoto e cores ajustáveis",
+    "categoryId": 15,
+    "price": 84.9,
+    "stock": 145
+  },
+  {
+    "name": "Sensor de Abertura Wi-Fi DoorAlert",
+    "description": "Sensor magnético para portas e janelas com notificação instantânea",
+    "categoryId": 20,
+    "price": 65.0,
+    "stock": 170
+  },
+  {
+    "name": "Termômetro Infravermelho TempScan",
+    "description": "Termômetro digital sem contato com leitura rápida e visor iluminado",
+    "categoryId": 19,
+    "price": 119.9,
+    "stock": 108
+  },
+  {
+    "name": "Massageador Cervical ShiatsuPulse",
+    "description": "Massageador elétrico para pescoço e ombros com função aquecimento",
+    "categoryId": 28,
+    "price": 269.9,
+    "stock": 59
+  },
+  {
+    "name": "Corda de Pular Digital FitnessJump",
+    "description": "Corda para treino aeróbico com contador de giros e calorias",
+    "categoryId": 29,
+    "price": 54.9,
+    "stock": 195
+  },
+  {
+    "name": "Tapete de Yoga Antiderrapante 6mm",
+    "description": "Tapete em TPE macio e aderente para yoga, pilates e alongamento",
+    "categoryId": 29,
+    "price": 114.9,
+    "stock": 112
+  },
+  {
+    "name": "Kit Faixas Elásticas Resistência 5 Níveis",
+    "description": "Conjunto de faixas para fortalecimento muscular e reabilitação",
+    "categoryId": 29,
+    "price": 74.9,
+    "stock": 160
+  },
+  {
+    "name": "Lanterna Tática LED Recarregável BeamX",
+    "description": "Lanterna de alumínio com foco ajustável e resistência à chuva",
+    "categoryId": 30,
+    "price": 99.9,
+    "stock": 128
+  },
+  {
+    "name": "Canivete Multiuso Inox 12 Funções",
+    "description": "Ferramenta dobrável de bolso com lâmina, alicate, chave e abridor",
+    "categoryId": 30,
+    "price": 109.9,
+    "stock": 84
+  },
+  {
+    "name": "Câmera de Ação 4K TrailCam",
+    "description": "Câmera esportiva com estabilização digital e caixa estanque",
+    "categoryId": 12,
+    "price": 699.0,
+    "stock": 49
+  },
+  {
+    "name": "Microfone de Lapela Sem Fio VoiceClip",
+    "description": "Sistema sem fio de clip com receptor para celulares e câmeras",
+    "categoryId": 17,
+    "price": 349.0,
+    "stock": 76
+  },
+  {
+    "name": "Interface de Áudio USB StudioBox 2",
+    "description": "Placa de som externa com duas entradas XLR/P10 e pré-amplificadores",
+    "categoryId": 17,
+    "price": 679.0,
+    "stock": 33
+  },
+  {
+    "name": "Placa de Vídeo RTX Compact 12GB",
+    "description": "GPU dedicada para jogos em alta definição e renderização gráfica",
+    "categoryId": 31,
+    "price": 2599.0,
+    "stock": 28
+  },
+  {
+    "name": "Fonte ATX 650W 80 Plus Bronze",
+    "description": "Fonte de alimentação para desktops com cabos flat e proteção OVP",
+    "categoryId": 31,
+    "price": 359.9,
+    "stock": 82
+  },
+  {
+    "name": "Memória RAM DDR4 16GB 3200MHz",
+    "description": "Módulo de memória de alta frequência com dissipador térmico",
+    "categoryId": 31,
+    "price": 239.9,
+    "stock": 140
+  },
+  {
+    "name": "Gabinete Mid Tower Vidro Temperado",
+    "description": "Gabinete para PC com lateral de vidro temperado e bom fluxo de ar",
+    "categoryId": 31,
+    "price": 319.9,
+    "stock": 57
+  },
+  {
+    "name": "Cooler para Processador TowerAir",
+    "description": "Dissipador a ar com heatpipes de cobre e ventoinha PWM de 120 mm",
+    "categoryId": 31,
+    "price": 159.0,
+    "stock": 96
+  },
+  {
+    "name": "Mousepad Speed XL 900x400mm",
+    "description": "Superfície estendida de tecido com base de borracha antiderrapante",
+    "categoryId": 5,
+    "price": 79.0,
+    "stock": 185
+  },
+  {
+    "name": "Headset Gamer Surround 7.1 Pro",
+    "description": "Fone para jogos com som espacial virtual e microfone removível",
+    "categoryId": 22,
+    "price": 339.9,
+    "stock": 90
+  },
+  {
+    "name": "Ring Light LED 12 Polegadas com Tripé",
+    "description": "Iluminador circular para fotos, vídeos e transmissões ao vivo",
+    "categoryId": 32,
+    "price": 149.9,
+    "stock": 114
+  },
+  {
+    "name": "Tripé Flexível para Celular e Câmera",
+    "description": "Tripé articulado com garras emborrachadas e encaixe universal",
+    "categoryId": 32,
+    "price": 69.0,
+    "stock": 132
+  },
+  {
+    "name": "Estabilizador Gimbal 3 Eixos PocketMove",
+    "description": "Estabilizador portátil para smartphones com rastreamento de objeto",
+    "categoryId": 32,
+    "price": 529.0,
+    "stock": 41
+  },
+  {
+    "name": "Cartão de Memória MicroSD 128GB V30",
+    "description": "Cartão de memória para gravação de vídeo 4K e aplicativos móveis",
+    "categoryId": 11,
+    "price": 109.0,
+    "stock": 205
+  },
+  {
+    "name": "Pen Drive 64GB USB 3.2 Dual",
+    "description": "Pendrive metálico com conectores USB-A e USB-C integrados",
+    "categoryId": 11,
+    "price": 74.0,
+    "stock": 175
+  },
+  {
+    "name": "Organizador de Cabos de Couro Sintético",
+    "description": "Conjunto de abraçadeiras e porta-cabos para evitar emaranhados",
+    "categoryId": 13,
+    "price": 44.9,
+    "stock": 230
+  },
+  {
+    "name": "Capa Protetora Rígida para Notebook 15",
+    "description": "Estojo estruturado com forro macio e zíper duplo reforçado",
+    "categoryId": 13,
+    "price": 94.9,
+    "stock": 122
+  },
+  {
+    "name": "Apoio Ergonômico para Punho em Gel",
+    "description": "Almofada de gel para teclado que reduz tensão nos pulsos ao digitar",
+    "categoryId": 7,
+    "price": 64.0,
+    "stock": 142
+  },
+  {
+    "name": "Descanso de Pés Ergonômico Inclinável",
+    "description": "Apoio para pés sob a mesa com superfície texturizada e ângulo livre",
+    "categoryId": 7,
+    "price": 119.0,
+    "stock": 78
+  },
+  {
+    "name": "Umidificador Ultrassônico MistDrop 3L",
+    "description": "Umidificador de ar silencioso com reservatório de 3 litros e névoa fina",
+    "categoryId": 18,
+    "price": 169.0,
+    "stock": 87
+  },
+  {
+    "name": "Desumidificador Compacto DrySpace",
+    "description": "Aparelho portátil para reduzir umidade em closets e pequenos cômodos",
+    "categoryId": 18,
+    "price": 299.0,
+    "stock": 46
+  },
+  {
+    "name": "Moedor de Café Elétrico BurrGrind",
+    "description": "Moedor com lâminas de aço e ajuste de espessura para coado ou espresso",
+    "categoryId": 33,
+    "price": 239.0,
+    "stock": 69
+  },
+  {
+    "name": "Balança de Precisão para Café com Timer",
+    "description": "Balança digital com sensibilidade de 0,1 g e cronômetro embutido",
+    "categoryId": 33,
+    "price": 139.0,
+    "stock": 81
+  },
+  {
+    "name": "Mixer de Mão 3 em 1 BlendStick",
+    "description": "Mixer vertical com lâminas em aço inox, copo medidor e batedor",
+    "categoryId": 34,
+    "price": 189.0,
+    "stock": 93
+  },
+  {
+    "name": "Sanduicheira Grill Antiaderente DuoPress",
+    "description": "Sanduicheira e grill elétrico com placas antiaderentes fáceis de limpar",
+    "categoryId": 34,
+    "price": 144.9,
+    "stock": 104
+  },
+  {
+    "name": "Conjunto de Facas Inox 6 Peças ChefSet",
+    "description": "Facas em aço inoxidável com cabo ergonômico e cepo de apoio",
+    "categoryId": 35,
+    "price": 199.9,
+    "stock": 72
+  },
+  {
+    "name": "Tábua de Corte em Bambu Antibacteriano",
+    "description": "Tábua resistente com canaleta coletora de líquidos para preparo de alimentos",
+    "categoryId": 35,
+    "price": 79.9,
+    "stock": 127
+  },
+  {
+    "name": "Pote Hermético de Vidro 1200ml",
+    "description": "Recipiente de vidro borossilicato com tampa de vedação de silicone",
+    "categoryId": 36,
+    "price": 54.9,
+    "stock": 190
+  },
+  {
+    "name": "Lixeira Inteligente com Sensor 12L",
+    "description": "Lixeira com abertura automática por aproximação e tampa silenciosa",
+    "categoryId": 36,
+    "price": 219.0,
+    "stock": 58
+  },
+  {
+    "name": "Varal de Chão Retrátil em Alumínio",
+    "description": "Varal dobrável leve e resistente à corrosão para áreas internas",
+    "categoryId": 37,
+    "price": 159.9,
+    "stock": 65
+  },
+  {
+    "name": "Vaporizador de Roupas Portátil SteamGo",
+    "description": "Steamer de mão para remover amassados de roupas em poucos segundos",
+    "categoryId": 37,
+    "price": 194.9,
+    "stock": 74
+  },
+  {
+    "name": "Cortina Blackout Tecido 2,80x1,80m",
+    "description": "Cortina com bloqueio de luz solar para quartos e salas de TV",
+    "categoryId": 38,
+    "price": 149.0,
+    "stock": 80
+  },
+  {
+    "name": "Almofada Lombar Viscoelástica",
+    "description": "Almofada de espuma viscoelástica com capa removível e lavável",
+    "categoryId": 38,
+    "price": 99.0,
+    "stock": 116
+  },
+  {
+    "name": "Difusor de Aromas Ultrassônico ZenMist",
+    "description": "Difusor para óleos essenciais com iluminação suave e desligamento automático",
+    "categoryId": 39,
+    "price": 124.9,
+    "stock": 109
+  },
+  {
+    "name": "Relógio de Parede Digital LED WallTime",
+    "description": "Relógio com grandes dígitos, data, temperatura e modo noturno",
+    "categoryId": 39,
+    "price": 115.0,
+    "stock": 88
+  },
+  {
+    "name": "Caixa Organizadora Dobrável com Tampa 40L",
+    "description": "Caixa estruturada para guardar roupas, documentos ou acessórios",
+    "categoryId": 40,
+    "price": 68.0,
+    "stock": 152
+  },
+  {
+    "name": "Kit Cabides Veludo Antiderrapante 20 Un",
+    "description": "Cabides ultrafinos revestidos que evitam que peças escorreguem",
+    "categoryId": 40,
+    "price": 75.0,
+    "stock": 134
+  },
+  {
+    "name": "Fonte Automática para Pets HydroPet 2.5L",
+    "description": "Bebedouro com circulação contínua de água e filtro de carvão ativado",
+    "categoryId": 41,
+    "price": 145.0,
+    "stock": 97
+  },
+  {
+    "name": "Comedouro Lento Antiestresse para Cães",
+    "description": "Tigela com relevos que estimula uma alimentação mais pausada",
+    "categoryId": 41,
+    "price": 49.9,
+    "stock": 168
+  },
+  {
+    "name": "Compressor de Ar Portátil Automotivo",
+    "description": "Bomba digital recarregável para calibrar pneus de carros e bicicletas",
+    "categoryId": 42,
+    "price": 209.9,
+    "stock": 71
+  },
+  {
+    "name": "Suporte Veicular Magnético para Painel",
+    "description": "Suporte compacto com ímãs de neodímio para fixar smartphone com firmeza",
+    "categoryId": 42,
+    "price": 59.0,
+    "stock": 188
+  },
+  {
+    "name": "Cadeado de Bicicleta Cabo de Aço 1,2m",
+    "description": "Trava de segurança com revestimento plástico e duas chaves",
+    "categoryId": 43,
+    "price": 64.9,
+    "stock": 124
+  },
+  {
+    "name": "Luz Traseira LED Recarregável para Bike",
+    "description": "Sinalizador traseiro com modos de pisca e fixação rápida no canote",
+    "categoryId": 43,
+    "price": 52.0,
+    "stock": 156
+  },
+  {
+    "name": "Bomba de Ar Manual de Pé com Manômetro",
+    "description": "Bomba de alta pressão com indicador analógico para pneus e bolas",
+    "categoryId": 44,
+    "price": 112.0,
+    "stock": 67
+  },
+  {
+    "name": "Garrafa Squeeze Esportiva Tritan 750ml",
+    "description": "Garrafa livre de BPA com tampa antivazamento e alça de transporte",
+    "categoryId": 44,
+    "price": 48.0,
+    "stock": 200
+  },
+  {
+    "name": "Kit Ferramentas Precisão 38 Peças",
+    "description": "Conjunto de chaves e ponteiras magnéticas para eletrônicos e óculos",
+    "categoryId": 45,
+    "price": 89.0,
+    "stock": 119
+  },
+  {
+    "name": "Parafusadeira Elétrica Sem Fio 4.8V",
+    "description": "Chave elétrica compacta com LED frontal e kit de bits variados",
+    "categoryId": 45,
+    "price": 169.9,
+    "stock": 63
+  },
+  {
+    "name": "Lupa de Mesa LED com Braço Articulado",
+    "description": "Lupa com aumento de 5x e iluminação circular para leitura e solda",
+    "categoryId": 46,
+    "price": 184.0,
+    "stock": 45
+  },
+  {
+    "name": "Quadro Branco Magnético 90x60cm",
+    "description": "Lousa branca com moldura em alumínio para anotações e planejamento",
+    "categoryId": 47,
+    "price": 159.0,
+    "stock": 53
+  },
+  {
+    "name": "Agenda Executiva Datada Capa Dura",
+    "description": "Agenda diária com planejamento mensal, índice telefônico e marcador",
+    "categoryId": 47,
+    "price": 57.9,
+    "stock": 148
+  },
+  {
+    "name": "Porta-Retrato Digital Wi-Fi 10 Polegadas",
+    "description": "Quadro digital IPS para exibir fotos enviadas remotamente pelo celular",
+    "categoryId": 48,
+    "price": 589.0,
+    "stock": 39
+  },
+  {
+    "name": "Mini Impressora Térmica Portátil PrintGo",
+    "description": "Impressora sem tinta para etiquetas, listas e notas via Bluetooth",
+    "categoryId": 49,
+    "price": 179.0,
+    "stock": 82
+  },
+  {
+    "name": "Rastreador de Objetos Bluetooth AirTagStyle",
+    "description": "Tag localizadora compacta para chaves, malas e mochilas",
+    "categoryId": 50,
+    "price": 129.0,
+    "stock": 138
+  }
+]
